@@ -1,0 +1,47 @@
+" .ideavimrc is a configuration file for IdeaVim plugin. It uses
+"   the same commands as the original .vimrc configuration.
+" You can find a list of commands here: https://jb.gg/h38q75
+" Find more examples here: https://jb.gg/share-ideavimrc
+
+" Source your .vimrc
+source ~/.vimrc
+
+let mapleader=" "
+
+"" -- Suggested options --
+" Show a few lines of context around the cursor. Note that this makes the
+" text scroll if you mouse-click near the start or end of the window.
+set scrolloff=5
+
+" Do incremental searching.
+set incsearch
+
+" Don't use Ex mode, use Q for formatting.
+map Q gq
+
+" --- Enable IdeaVim plugins https://jb.gg/ideavim-plugins
+
+" Highlight copied text
+Plug 'machakann/vim-highlightedyank'
+" Commentary plugin
+Plug 'tpope/vim-commentary'
+
+"" -- Map IDE actions to IdeaVim -- https://jb.gg/abva4t
+map <c-.> <Action>(ShowIntentionActions)
+nmap <c-h> <Action>(ActivateProjectToolWindow)
+nmap <leader>fe <Action>(SearchEverywhere)
+nmap <leader>ff <Action>(FindInPath)
+nmap <leader>fh <Action>(Find)
+nmap <leader>fr <Action>(Replace)
+nmap <leader>r <Action>(RenameElement)
+nmap <leader>co <Action>(CloseAllEditorsButActive)
+nmap <leader>hh <Action>(ShowHarpoon)
+nmap <leader>ha <Action>(AddToHarpoon)
+nmap <leader>j <Action>(GotoHarpoon1)
+nmap <leader>k <Action>(GotoHarpoon2)
+nmap <leader>l <Action>(GotoHarpoon3)
+nmap <leader>; <Action>(GotoHarpoon4)
+nmap <leader>aj <Action>(SetHarpoon1)
+nmap <leader>ak <Action>(SetHarpoon2)
+nmap <leader>al <Action>(SetHarpoon3)
+nmap <leader>a; <Action>(SetHarpoon4)
